@@ -37,6 +37,40 @@
     #title p.hide { opacity:0; }
   }
 </style>
+<!-- Яндекс Метрика (счётчик 114988029, Вебвизор выключен) -->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=114988029','ym');
+ym(114988029,'init',{clickmap:true,accurateTrackBounce:true,trackLinks:true,referrer:document.referrer,url:location.href});
+(function(){
+  function goal(n){try{ym(114988029,'reachGoal',n);}catch(e){}}
+  if(/\/3d\/?$/.test(location.pathname)){goal('open_3d');}
+  document.addEventListener('click',function(ev){
+    var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null; if(!a)return;
+    var h=a.href;
+    if(h.indexOf('avito.ru')>-1)goal('click_avito');
+    else if(h.indexOf('t.me/')>-1)goal('click_telegram');
+    else if(h.indexOf('max.ru/join')>-1)goal('click_max_channel');
+    else if(h.indexOf('max.ru/')>-1)goal('write_max');
+  },true);
+  function bar(){
+    try{if(localStorage.getItem('cookie_ok')==='1')return;}catch(e){}
+    var d=document.createElement('div');
+    d.setAttribute('role','note');
+    d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#122636;color:#e4ecf1;border:1px solid #24445a;border-radius:10px;padding:10px 12px;font:14px/1.4 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;gap:10px;align-items:center;box-shadow:0 4px 16px rgba(0,0,0,.4)';
+    d.innerHTML='<span style="flex:1">Сайт использует cookie и Яндекс Метрику, чтобы считать посещения. Имена и телефоны не собираются.</span>';
+    var b=document.createElement('button');
+    b.type='button';b.textContent='Понятно';
+    b.style.cssText='flex:none;background:#c9a45c;color:#1a1206;border:0;border-radius:16px;padding:7px 14px;font:600 14px/1 inherit;cursor:pointer';
+    b.onclick=function(){try{localStorage.setItem('cookie_ok','1');}catch(e){} d.remove();};
+    d.appendChild(b);document.body.appendChild(d);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bar);else bar();
+})();
+</script>
+<!-- /Яндекс Метрика -->
 </head>
 <body>
 <div id="wrap">

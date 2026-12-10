@@ -163,7 +163,41 @@ section{scroll-margin-top:16px}
 document.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var el=document.getElementById(a.getAttribute("href").slice(1));if(!el)return;e.preventDefault();moved=true;el.scrollIntoView()})})();</script>
 <style>.tabs{position:sticky;top:0;z-index:20;background:#0b1a26;box-shadow:0 0 0 100vmax #0b1a26;clip-path:inset(0 -100vmax);border-bottom:1px solid rgba(36,68,90,.6);padding-top:8px;padding-bottom:8px}</style>
 <style>section{scroll-margin-top:96px}#gallery .gallery .wide{aspect-ratio:1280/560}@media (min-width:1000px){#gallery .gallery{grid-template-columns:repeat(4,1fr)}#gallery .wide{grid-column:span 4}#order{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;align-items:center}#order h2{grid-column:1/-1}#order .offer{display:block}#order .offer .btns{flex-direction:row}}.shot{aspect-ratio:16/9;border-radius:10px;background:var(--hull);margin:0 0 14px}.todo-btn{opacity:.75;border:2px dashed #1a1408}button.btn{font-family:inherit;cursor:pointer}@media (min-width:1000px){.shot{aspect-ratio:21/9}}</style>
-<style>.btn.ghost.todo-btn{border:2px dashed var(--brass)}#links .btns{flex-direction:row;margin-top:14px}</style>
+<style>@media(max-width:700px){section[id]{scroll-margin-top:128px!important}}.btn.ghost.todo-btn{border:2px dashed var(--brass)}#links .btns{flex-direction:row;margin-top:14px}</style>
+<!-- Яндекс Метрика (счётчик 114988029, Вебвизор выключен) -->
+<script>
+(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();
+for(var j=0;j<document.scripts.length;j++){if(document.scripts[j].src===r){return;}}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+(window,document,'script','https://mc.yandex.ru/metrika/tag.js?id=114988029','ym');
+ym(114988029,'init',{clickmap:true,accurateTrackBounce:true,trackLinks:true,referrer:document.referrer,url:location.href});
+(function(){
+  function goal(n){try{ym(114988029,'reachGoal',n);}catch(e){}}
+  if(/\/3d\/?$/.test(location.pathname)){goal('open_3d');}
+  document.addEventListener('click',function(ev){
+    var a=ev.target&&ev.target.closest?ev.target.closest('a[href]'):null; if(!a)return;
+    var h=a.href;
+    if(h.indexOf('avito.ru')>-1)goal('click_avito');
+    else if(h.indexOf('t.me/')>-1)goal('click_telegram');
+    else if(h.indexOf('max.ru/join')>-1)goal('click_max_channel');
+    else if(h.indexOf('max.ru/')>-1)goal('write_max');
+  },true);
+  function bar(){
+    try{if(localStorage.getItem('cookie_ok')==='1')return;}catch(e){}
+    var d=document.createElement('div');
+    d.setAttribute('role','note');
+    d.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:9999;max-width:560px;margin:0 auto;background:#122636;color:#e4ecf1;border:1px solid #24445a;border-radius:10px;padding:10px 12px;font:14px/1.4 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;display:flex;gap:10px;align-items:center;box-shadow:0 4px 16px rgba(0,0,0,.4)';
+    d.innerHTML='<span style="flex:1">Сайт использует cookie и Яндекс Метрику, чтобы считать посещения. Имена и телефоны не собираются.</span>';
+    var b=document.createElement('button');
+    b.type='button';b.textContent='Понятно';
+    b.style.cssText='flex:none;background:#c9a45c;color:#1a1206;border:0;border-radius:16px;padding:7px 14px;font:600 14px/1 inherit;cursor:pointer';
+    b.onclick=function(){try{localStorage.setItem('cookie_ok','1');}catch(e){} d.remove();};
+    d.appendChild(b);document.body.appendChild(d);
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bar);else bar();
+})();
+</script>
+<!-- /Яндекс Метрика -->
 </head>
 <body>
 
@@ -186,7 +220,7 @@ document.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKe
   <p class="privacy rv">Эта страница ничего о вас не собирает: без регистрации, без cookies и рекламы. Считается только общее число посещений — анонимно.</p>
 </header>
 
-<nav class="tabs" aria-label="Разделы"><a href="../">← Все проекты</a><a href="#top">В начало</a><a href="#order">Купить</a><a href="#build">Из чего собрана</a><a href="#how">Как купить</a><a href="#history">История</a><a href="#series">Лодки серии</a><a href="#plaques">Таблички</a></nav>
+<nav class="tabs" aria-label="Разделы"><a href="../">← Все проекты</a><a href="#top">В начало</a><a href="#order">Купить</a><a href="#build">Из чего собрана</a><a href="#how">Как купить</a><a href="#bonus">Скидки</a><a href="#history">История</a><a href="#series">Лодки серии</a><a href="#plaques">Таблички</a></nav>
 
 <section id="order" class="rv">
   <h2>Купить модель</h2>
@@ -265,8 +299,24 @@ document.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKe
   <ol class="steps">
     <li class="rv"><b>Напишите мастеру</b><span class="muted">На Авито, в Telegram или MAX. Отвечаю в течение дня.</span></li>
     <li class="rv" style="--i:1"><b>Договоримся о получении</b><span class="muted">Модель в наличии или под заказ. Отправка по договорённости.</span></li>
-    <li class="rv" style="--i:2"><b>Оплата и получение</b><span class="muted">При встрече или через Авито с доставкой.</span></li>
+    <li class="rv" style="--i:2"><b>Оплата и получение</b><span class="muted">При встрече или через Авито с доставкой. При доставке мачты и флаги едут отдельно: <a href="sborka/">как их поставить</a>.</span></li>
   </ol>
+</section>
+
+<section id="bonus">
+  <h2 class="rv">Скидки и пожелания</h2>
+  <div class="facts">
+    <div class="fact rv"><b>Нашли ошибку на сайте: 500 ₽</b>Скидка на первую покупку тому, кто первым сообщит о существенной ошибке: неверный факт о корабле или то, что не работает. Факты сверяем только по открытым источникам.</div>
+    <div class="fact rv"><b>Привели друга: 500 ₽ вам и 500 ₽ другу</b>Друг называет ваше имя, когда пишет мастеру. Ваша скидка действует после его покупки.</div>
+    <div class="fact rv"><b>Привели двух друзей: 1 500 ₽</b>Скидка на вашу следующую модель, когда купили оба.</div>
+    <div class="fact rv"><b>Повторный заказ: 500 ₽</b>Скидка на вторую и каждую следующую модель.</div>
+  </div>
+  <p class="muted" style="font-size:14px;margin:12px 0">На одну модель действует одна скидка, самая большая из ваших.</p>
+  <p><b>Что добавить или исправить? Какую модель сделать следующей?</b> Напишите мастеру, каждое пожелание читаю сам.</p>
+  <div class="btns">
+    <a class="btn" href="https://t.me/VladislavLit?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9F%D0%BE%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%B8%D0%BB%D0%B8%20%D0%B7%D0%B0%D0%BC%D0%B5%D1%87%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BF%D0%BE%20%D1%81%D0%B0%D0%B9%D1%82%D1%83%3A%20" target="_blank" rel="noopener">Написать в Telegram</a>
+    <a class="btn ghost" href="https://max.ru/u/f9LHodD0cOLcMY4f3s_uxcwZfXMZMHUdg1kPJfJSq2hI_HUZZrkTc-SG7pM" target="_blank" rel="noopener">Написать в MAX</a>
+  </div>
 </section>
 
 <section id="links">
